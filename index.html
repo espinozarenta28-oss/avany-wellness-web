@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avany Wellness Spa</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css?v=31">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            AVANY <span>WELLNESS SPA</span>
+        </div>
+
+        <div class="nav-right">
+            <div class="nav-menu">
+                <a href="#servicios" data-key="menu-services">SERVICIOS</a>
+                <a href="#nosotros" data-key="menu-about">NOSOTROS</a>
+            </div>
+
+            <div class="lang-selector">
+                <div class="lang-current">
+                    <span id="current-lang-text">ESPAÑOL</span>
+                    <span class="arrow">▼</span>
+                </div>
+
+                <div class="lang-dropdown">
+                    <button onclick="changeLanguage('es')">🇪🇸 ESPAÑOL</button>
+                    <button onclick="changeLanguage('en')">🇺🇸 ENGLISH</button>
+                </div>
+            </div>
+
+            <a id="advisorBtn" href="https://wa.me/51932102600?text=Hola,%20deseo%20contactar%20con%20una%20asesora%20de%20Avany%20Wellness%20Spa" class="btn-assess" target="_blank" data-key="nav-btn">ASESORÍA</a>
+        </div>
+    </nav>
+
+    <header class="hero-section" id="inicio">
+        <video class="video-bg" autoplay loop muted playsinline webkit-playsinline preload="auto">
+            <source src="bg-video.mp4" type="video/mp4">
+        </video>
+
+        <div class="hero-content">
+            <a id="reserveBtn" href="https://wa.me/51932102600?text=Hola,%20deseo%20agendar%20una%20cita%20en%20Avany%20Wellness%20Spa" class="btn-primary" target="_blank" data-key="hero-btn">AGENDAR CITA</a>
+        </div>
+    </header>
+
+    <section id="servicios" class="services-section">
+        <div class="services-intro">
+            <div class="services-intro-left">
+                <span class="services-kicker" data-key="services-kicker">EXPERIENCIAS AVANY</span>
+                <h2 data-key="services-title">Tratamientos que elevan tu bienestar</h2>
+            </div>
+
+            <div class="services-intro-right">
+                <p data-key="services-subtitle">Descubre una selección de experiencias pensadas para cuidar tu piel, aliviar el estrés y ayudarte a elegir el tratamiento ideal según lo que tu cuerpo necesita.</p>
+
+                <a id="servicesAdvisorBtn" href="https://wa.me/51932102600?text=Hola,%20quiero%20una%20asesoria%20para%20elegir%20mi%20tratamiento%20en%20Avany%20Wellness%20Spa" class="services-intro-btn" target="_blank" data-key="services-intro-btn">RECIBIR ASESORÍA</a>
+            </div>
+        </div>
+
+        <div class="services-showcase">
+            <article class="service-panel">
+                <div class="service-top">
+                    <span class="service-number">01</span>
+                    <span class="service-tag" data-key="service-one-tag">ROSTRO</span>
+                </div>
+
+                <div class="service-content">
+                    <h3 data-key="service-one-title">Limpieza facial</h3>
+                    <p data-key="service-one-text">Una opción ideal para renovar la piel, retirar impurezas y devolver luminosidad al rostro con una atención delicada y personalizada.</p>
+                </div>
+
+                <a href="https://wa.me/51932102600?text=Hola,%20deseo%20informacion%20sobre%20la%20limpieza%20facial%20en%20Avany%20Wellness%20Spa" target="_blank" data-key="service-link" data-link-es="https://wa.me/51932102600?text=Hola,%20deseo%20informacion%20sobre%20la%20limpieza%20facial%20en%20Avany%20Wellness%20Spa" data-link-en="https://www.instagram.com/avanyspa?igsh=MXRxY3lxdmN0N3k4aw==">CONSULTAR SERVICIO</a>
+            </article>
+
+            <article class="service-panel">
+                <div class="service-top">
+                    <span class="service-number">02</span>
+                    <span class="service-tag" data-key="service-two-tag">RELAJACIÓN</span>
+                </div>
+
+                <div class="service-content">
+                    <h3 data-key="service-two-title">Masajes relajantes</h3>
+                    <p data-key="service-two-text">Diseñados para liberar tensión, reducir el estrés y regalarte una pausa de calma en un ambiente cálido y elegante.</p>
+                </div>
+
+                <a href="https://wa.me/51932102600?text=Hola,%20deseo%20informacion%20sobre%20masajes%20relajantes%20en%20Avany%20Wellness%20Spa" target="_blank" data-key="service-link" data-link-es="https://wa.me/51932102600?text=Hola,%20deseo%20informacion%20sobre%20masajes%20relajantes%20en%20Avany%20Wellness%20Spa" data-link-en="https://www.instagram.com/avanyspa?igsh=MXRxY3lxdmN0N3k4aw==">CONSULTAR SERVICIO</a>
+            </article>
+
+            <article class="service-panel">
+                <div class="service-top">
+                    <span class="service-number">03</span>
+                    <span class="service-tag" data-key="service-three-tag">BIENESTAR CORPORAL</span>
+                </div>
+
+                <div class="service-content">
+                    <h3 data-key="service-three-title">Tratamientos corporales</h3>
+                    <p data-key="service-three-text">Experiencias enfocadas en el cuidado estético y corporal, adaptadas a tus objetivos con una atención cercana.</p>
+                </div>
+
+                <a href="https://wa.me/51932102600?text=Hola,%20deseo%20informacion%20sobre%20tratamientos%20corporales%20en%20Avany%20Wellness%20Spa" target="_blank" data-key="service-link" data-link-es="https://wa.me/51932102600?text=Hola,%20deseo%20informacion%20sobre%20tratamientos%20corporales%20en%20Avany%20Wellness%20Spa" data-link-en="https://www.instagram.com/avanyspa?igsh=MXRxY3lxdmN0N3k4aw==">CONSULTAR SERVICIO</a>
+            </article>
+
+            <article class="service-panel">
+                <div class="service-top">
+                    <span class="service-number">04</span>
+                    <span class="service-tag" data-key="service-four-tag">EQUILIBRIO</span>
+                </div>
+
+                <div class="service-content">
+                    <h3 data-key="service-four-title">Spa y bienestar</h3>
+                    <p data-key="service-four-text">Rituales creados para equilibrar cuerpo y mente, ofreciendo una experiencia envolvente de descanso, armonía y renovación.</p>
+                </div>
+
+                <a href="https://wa.me/51932102600?text=Hola,%20deseo%20informacion%20sobre%20spa%20y%20bienestar%20en%20Avany%20Wellness%20Spa" target="_blank" data-key="service-link" data-link-es="https://wa.me/51932102600?text=Hola,%20deseo%20informacion%20sobre%20spa%20y%20bienestar%20en%20Avany%20Wellness%20Spa" data-link-en="https://www.instagram.com/avanyspa?igsh=MXRxY3lxdmN0N3k4aw==">CONSULTAR SERVICIO</a>
+            </article>
+
+            <article class="service-panel">
+                <div class="service-top">
+                    <span class="service-number">05</span>
+                    <span class="service-tag" data-key="service-five-tag">ORIENTACIÓN</span>
+                </div>
+
+                <div class="service-content">
+                    <h3 data-key="service-five-title">Asesoría estética</h3>
+                    <p data-key="service-five-text">Si aún no sabes qué tratamiento elegir, te orientamos para encontrar la mejor opción según tu necesidad.</p>
+                </div>
+
+                <a href="https://wa.me/51932102600?text=Hola,%20quiero%20una%20asesoria%20para%20elegir%20mi%20tratamiento%20en%20Avany%20Wellness%20Spa" target="_blank" data-key="service-link" data-link-es="https://wa.me/51932102600?text=Hola,%20quiero%20una%20asesoria%20para%20elegir%20mi%20tratamiento%20en%20Avany%20Wellness%20Spa" data-link-en="https://www.instagram.com/avanyspa?igsh=MXRxY3lxdmN0N3k4aw==">CONSULTAR SERVICIO</a>
+            </article>
+
+            <article class="service-panel panel-featured">
+                <div class="service-top">
+                    <span class="service-number">06</span>
+                    <span class="service-tag" data-key="service-six-tag">PRIMERA VISITA</span>
+                </div>
+
+                <div class="service-content">
+                    <h3 data-key="service-six-title">Beneficio especial para nuevas clientas</h3>
+                    <p data-key="service-six-text">Agenda tu primera cita y consulta por el beneficio disponible para disfrutar tu experiencia Avany desde el primer contacto.</p>
+                </div>
+
+                <a href="https://wa.me/51932102600?text=Hola,%20deseo%20recibir%20el%20beneficio%20de%20mi%20primera%20cita%20en%20Avany%20Wellness%20Spa" target="_blank" data-key="service-featured-btn" data-link-es="https://wa.me/51932102600?text=Hola,%20deseo%20recibir%20el%20beneficio%20de%20mi%20primera%20cita%20en%20Avany%20Wellness%20Spa" data-link-en="https://www.instagram.com/avanyspa?igsh=MXRxY3lxdmN0N3k4aw==">QUIERO MI BENEFICIO</a>
+            </article>
+        </div>
+    </section>
+
+    <section id="nosotros" class="about-section">
+        <div class="about-shell">
+            <span class="about-kicker" data-key="about-kicker">ESENCIA AVANY</span>
+            <h2 data-key="about-title">Cuidado, elegancia y bienestar en un mismo espacio</h2>
+            <p data-key="about-text">En Avany Wellness Spa creamos experiencias pensadas para que cada visita se sienta especial. Combinamos atención personalizada, un ambiente cálido y tratamientos enfocados en tu bienestar y belleza.</p>
+        </div>
+    </section>
+
+    <div class="social-container">
+        <div class="social-popup" id="socialPopup">
+            <span class="popup-title" id="popupTitle">Asesora Avany</span>
+            <span class="popup-text" id="popupText">Hola 👋 ¿deseas recibir un descuento en tu primera cita?</span>
+        </div>
+
+        <div class="social-buttons">
+            <a id="instagramMain" href="https://www.instagram.com/avanyspa?igsh=MXRxY3lxdmN0N3k4aw==" class="instagram-btn" target="_blank" aria-label="Instagram Avany Spa">
+                <svg viewBox="0 0 24 24">
+                    <path d="M7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4A5.8 5.8 0 0 1 16.2 22H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2Zm0 2A3.8 3.8 0 0 0 4 7.8v8.4A3.8 3.8 0 0 0 7.8 20h8.4a3.8 3.8 0 0 0 3.8-3.8V7.8A3.8 3.8 0 0 0 16.2 4H7.8Zm8.7 2.3a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"></path>
+                </svg>
+
+                <span class="social-badge instagram-badge" id="instagramBadge">1</span>
+            </a>
+
+            <a id="whatsappMain" href="https://wa.me/51932102600?text=Hola,%20deseo%20recibir%20un%20descuento%20en%20mi%20primera%20cita%20en%20Avany%20Wellness%20Spa" class="whatsapp-btn" target="_blank" aria-label="WhatsApp Avany Spa">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+
+                <span class="social-badge whatsapp-badge" id="whatsappBadge">1</span>
+            </a>
+        </div>
+    </div>
+
+    <script src="script.js?v=31"></script>
+</body>
+</html>
